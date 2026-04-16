@@ -1,0 +1,13 @@
+[build]
+  publish = "public"
+  functions = "netlify/functions"
+
+[[redirects]]
+  from = "/"
+  to = "/.netlify/functions/site"
+  status = 200
+
+[[redirects]]
+  from = "/cyrilace-va"
+  to = "/.netlify/functions/site"
+  status = 200

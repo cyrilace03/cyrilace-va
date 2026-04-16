@@ -1,0 +1,9 @@
+{
+  "name": "cyrilace-netlify-site",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Netlify wrapper for the published Canva portfolio with only the requested edits.",
+  "engines": {
+    "node": ">=18"
+  }
+}
